@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise | Memories</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="memories">
+  <canvas class="confetti-canvas" data-confetti="ambient" aria-hidden="true"></canvas>
+
+  <main class="screen page-screen">
+    <nav class="top-nav" aria-label="Birthday journey">
+      <a class="nav-mark transition-link" href="index.html">For Her</a>
+      <span>1 / 4</span>
+    </nav>
+
+    <section class="content-shell" aria-labelledby="memories-title">
+      <div class="section-heading">
+        <p class="eyebrow">Memory gallery</p>
+        <h1 id="memories-title">Moments That Feel Like Magic</h1>
+      </div>
+
+      <div class="memory-grid">
+        <button class="memory-card" type="button" data-lightbox="assets/images/m1.svg" data-caption="Some moments become special simply because you are in them.">
+          <img src="assets/images/m1.JPEG" alt="Elegant birthday memory card with a soft portrait frame">
+          <span>You make every moment more beautiful</span>
+        </button>
+        <button class="memory-card" type="button" data-lightbox="assets/images/m2.svg" data-caption="Your smile has a way of making ordinary days feel warm and unforgettable.">
+          <img src="assets/images/m2.JPEG" alt="Blush birthday memory card celebrating a beautiful smile">
+          <span>May your day be as beautiful as your smile</span>
+        </button>
+        <button class="memory-card" type="button" data-lightbox="assets/images/m3.svg" data-caption="Here is to more memories, more laughter, and the kind of happiness that stays.">
+          <img src="assets/images/m3.JPEG" alt="Dreamy lavender memory card with stars and photo frames">
+          <span>Here is to more laughter and happiness</span>
+        </button>
+        <button class="memory-card" type="button" data-lightbox="assets/images/m4.svg" data-caption="You deserve all the love, calm, sparkle, and joy this year can possibly hold.">
+          <img src="assets/images/m4.JPEG" alt="Rose gold birthday memory card with ribbon and sparkle details">
+          <span>You deserve all the love and joy in the world</span>
+        </button>
+      </div>
+
+      <div class="next-strip">
+        <a class="primary-btn transition-link" href="fun.html">Reveal the Notes <span aria-hidden="true">-&gt;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" data-lightbox-modal hidden>
+    <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close memory">x</button>
+    <img src="" alt="">
+    <p></p>
+  </div>
+</body>
+</html>

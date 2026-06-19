@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Final balloon note card</title>
+  <desc id="desc">A premium final birthday card with cake, stars, and a final wish message.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#4d2a3d"/>
+      <stop offset=".52" stop-color="#7b3b58"/>
+      <stop offset="1" stop-color="#8f75d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="30" fill="url(#night)"/>
+  <g fill="#fffaf6" opacity=".9">
+    <circle cx="102" cy="92" r="6"/>
+    <circle cx="608" cy="126" r="8"/>
+    <circle cx="164" cy="394" r="7"/>
+    <circle cx="548" cy="424" r="6"/>
+  </g>
+  <g transform="translate(214 108)">
+    <rect x="74" y="190" width="260" height="90" rx="18" fill="#8f75d6"/>
+    <rect x="104" y="128" width="200" height="82" rx="18" fill="#fff0c7"/>
+    <rect x="138" y="74" width="132" height="74" rx="18" fill="#f6c7d7"/>
+    <path d="M96 190c26 22 52 22 78 0s52-22 78 0 52 22 78 0" fill="none" stroke="#fffaf6" stroke-width="14" stroke-linecap="round"/>
+    <g>
+      <rect x="152" y="22" width="16" height="56" rx="5" fill="#fffaf6"/>
+      <rect x="196" y="12" width="16" height="66" rx="5" fill="#fffaf6"/>
+      <rect x="240" y="22" width="16" height="56" rx="5" fill="#fffaf6"/>
+      <path d="M160 8c18 18-18 18 0 0zM204 0c18 18-18 18 0 0zM248 8c18 18-18 18 0 0z" fill="#d6aa62"/>
+    </g>
+  </g>
+  <path d="M106 188l11 23 26 4-19 18 5 26-23-13-24 13 5-26-19-18 26-4zM586 238l13 27 30 4-22 21 6 30-27-15-27 15 6-30-22-21 30-4z" fill="#f8ddc8"/>
+  <text x="360" y="456" text-anchor="middle" fill="#fffaf6" font-family="Georgia, serif" font-size="40" font-weight="700">One Final Wish Awaits</text>
+</svg>

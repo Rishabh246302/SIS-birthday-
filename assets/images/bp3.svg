@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Balloon note card three</title>
+  <desc id="desc">A dreamy lavender birthday card wishing gentle dreams and brave wins.</desc>
+  <defs>
+    <linearGradient id="morning" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e8dcff"/>
+      <stop offset=".5" stop-color="#fff7ef"/>
+      <stop offset="1" stop-color="#fff0c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="30" fill="url(#morning)"/>
+  <path d="M0 342c104-58 216-70 336-34s248 30 384-18v230H0z" fill="#fde2eb" opacity=".68"/>
+  <circle cx="360" cy="176" r="76" fill="#fff0c7" stroke="#d6aa62" stroke-width="5"/>
+  <path d="M110 348c120-44 232-44 336 0s158 47 164 6" fill="none" stroke="#fffaf6" stroke-width="26" stroke-linecap="round"/>
+  <g fill="#8f75d6">
+    <path d="M132 112l13 26 29 4-21 20 5 29-26-14-26 14 5-29-21-20 29-4z"/>
+    <path d="M560 104l10 21 24 3-17 17 4 24-21-12-22 12 4-24-17-17 24-3z"/>
+  </g>
+  <g fill="none" stroke="#c95f86" stroke-width="7" stroke-linecap="round" opacity=".72">
+    <path d="M198 284c42-52 92-52 150 0"/>
+    <path d="M392 286c32-42 70-42 112 0"/>
+  </g>
+  <text x="360" y="438" text-anchor="middle" fill="#4d2a3d" font-family="Georgia, serif" font-size="41" font-weight="700">Gentle Dreams, Brave Wins</text>
+</svg>

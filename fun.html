@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise | Balloon Pop</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="fun">
+  <canvas class="confetti-canvas" data-confetti="ambient" aria-hidden="true"></canvas>
+
+  <main class="screen page-screen">
+    <nav class="top-nav" aria-label="Birthday journey">
+      <a class="nav-mark transition-link" href="memories.html">Memories</a>
+      <span>2 / 4</span>
+    </nav>
+
+    <section class="content-shell fun-shell" aria-labelledby="fun-title">
+      <div class="section-heading">
+        <p class="eyebrow">Hidden messages</p>
+        <h1 id="fun-title">Pop Every Little Secret</h1>
+      </div>
+
+      <div class="balloon-stage" aria-live="polite">
+        <button class="pop-balloon pink" type="button" data-image="assets/images/bg1.JPEG" data-message="You have a beautiful way of making people feel cared for and seen."><span>?</span></button>
+        <button class="pop-balloon blue" type="button" data-image="assets/images/bg2.JPEG" data-message="Your smile can soften the whole room, and your heart makes it brighter."><span>?</span></button>
+        <button class="pop-balloon green" type="button" data-image="assets/images/bg3.JPEG" data-message="May this year bring gentle mornings, brave dreams, and wins that feel deeply yours."><span>?</span></button>
+        <button class="pop-balloon yellow" type="button" data-image="assets/images/bg4.JPEG" data-message="You are the kind of girl people remember with warmth, gratitude, and a little sparkle."><span>?</span></button>
+        <button class="pop-balloon violet" type="button" data-image="assets/images/bg5.JPEG" data-message="One final wish is waiting after the cake, and it belongs only to you."><span>?</span></button>
+      </div>
+
+      <div class="message-board" data-message-board>Pop a balloon to reveal a sweet note and surprise image.</div>
+
+      <div class="next-strip">
+        <a class="primary-btn transition-link locked" href="cake.html" data-requires-balloons>Make a Wish <span aria-hidden="true">-&gt;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div class="image-popup" data-balloon-popup hidden>
+    <div class="image-popup-card" role="dialog" aria-modal="true" aria-label="Balloon surprise image">
+      <button class="lightbox-close" type="button" data-balloon-popup-close aria-label="Close surprise image">x</button>
+      <img src="" alt="Birthday surprise image from popped balloon">
+      <p data-balloon-popup-caption></p>
+    </div>
+  </div>
+</body>
+</html>

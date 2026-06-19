@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise | Cake</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="cake">
+  <canvas class="confetti-canvas" data-confetti="ambient" aria-hidden="true"></canvas>
+
+  <main class="screen page-screen">
+    <nav class="top-nav" aria-label="Birthday journey">
+      <a class="nav-mark transition-link" href="fun.html">Notes</a>
+      <span>3 / 4</span>
+    </nav>
+
+    <section class="content-shell cake-shell" aria-labelledby="cake-title">
+      <div class="section-heading">
+        <p class="eyebrow">Make a wish</p>
+        <h1 id="cake-title">A Candle Wish Just for You</h1>
+      </div>
+
+      <div class="cake-scene" data-cake-scene>
+        <div class="sparkle-field" aria-hidden="true"></div>
+        <div class="cake" aria-label="Animated birthday cake">
+          <div class="candles">
+            <span class="candle"><i></i></span>
+            <span class="candle"><i></i></span>
+            <span class="candle"><i></i></span>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+          <div class="plate"></div>
+        </div>
+      </div>
+
+      <div class="wish-controls">
+        <button class="primary-btn" type="button" data-blow-candles>Blow Out the Candles</button>
+        <p data-cake-status>Close your eyes for a second and make the sweetest wish.</p>
+      </div>
+
+      <div class="next-strip" hidden data-final-link-wrap>
+        <a class="primary-btn transition-link" href="final.html">Open the Final Wish <span aria-hidden="true">-&gt;</span></a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

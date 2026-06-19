@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Balloon note card two</title>
+  <desc id="desc">A soft birthday card celebrating a smile that brightens everything.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffaf6"/>
+      <stop offset=".56" stop-color="#f8ddc8"/>
+      <stop offset="1" stop-color="#fde2eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="30" fill="url(#bg)"/>
+  <path d="M0 110c122 58 238 58 350 0s230-58 370 0v410H0z" fill="#fffaf6" opacity=".48"/>
+  <circle cx="360" cy="206" r="108" fill="#fff0c7" stroke="#d6aa62" stroke-width="5"/>
+  <circle cx="326" cy="184" r="12" fill="#4d2a3d"/>
+  <circle cx="394" cy="184" r="12" fill="#4d2a3d"/>
+  <path d="M316 228c30 34 58 34 88 0" fill="none" stroke="#4d2a3d" stroke-width="12" stroke-linecap="round"/>
+  <path d="M224 150c36-44 82-58 136-42M496 154c-36-44-82-58-136-42" fill="none" stroke="#c95f86" stroke-width="16" stroke-linecap="round" opacity=".55"/>
+  <g fill="#8f75d6" opacity=".78">
+    <path d="M116 132l11 23 26 4-19 18 5 26-23-13-24 13 5-26-19-18 26-4z"/>
+    <path d="M584 308l12 25 28 4-20 19 5 28-25-14-25 14 5-28-20-19 28-4z"/>
+  </g>
+  <text x="360" y="430" text-anchor="middle" fill="#4d2a3d" font-family="Georgia, serif" font-size="40" font-weight="700">Your Smile Brightens Everything</text>
+</svg>
